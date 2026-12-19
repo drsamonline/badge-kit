@@ -77,3 +77,10 @@ test-kit.js     the runner the suite reports into, vendored from drsamonline/tes
 docs/           the landing page and the badges
 VERSION         the version this file describes
 ```
+
+## Adopted by
+
+| Repository | Claims drawn locally | When |
+|---|---|---|
+| `i18n-kit` | licence, tests, dependencies — the three claims that belong to the repository; the CI badge stays remote because it is GitHub's live status, which is data rather than a claim | 2026-12-19 |
+
